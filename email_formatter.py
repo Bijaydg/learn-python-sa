@@ -13,3 +13,6 @@ print(f"Cleaned Email: {email_clean}")
 print(f"Username: {username}")
 print(f"Domain: {domain}")
 
+
+
+
